@@ -1,1 +1,1 @@
-## ADR-001-database-design
+## 001-database-design
